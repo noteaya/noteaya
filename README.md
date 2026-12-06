@@ -1,50 +1,133 @@
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=190&section=header&text=Alexander%20Bakhtin&fontSize=40&fontColor=F8FAFC&fontAlignY=35&desc=python%20%7C%20golang%20%7C%20systems&descSize=16&descAlignY=58&animation=fadeIn"
-    width="100%"
-    alt="Alexander Bakhtin — Python, Go and systems"
+
+<div align="center">
+
+<table width="100%" border="0" cellpadding="8" cellspacing="0">
+<tr>
+<td width="62%" valign="middle" align="left">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=36&duration=3500&pause=700&color=E6EDF3&center=false&vCenter=true&multiline=true&repeat=false&width=600&height=100&lines=Hey+there;I'm+Alexander+%2F+noteaya"
   />
-</p>
-<h3 align="center">developer · python · golang · systems</h3>
-<p align="center">
-  <a href="https://t.me/aeternaamor">
-    <img src="https://img.shields.io/badge/Telegram-%40aeternaamor-161B22?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram" />
-  </a>
-</p>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=36&duration=3500&pause=700&color=30363D&center=false&vCenter=true&multiline=true&repeat=false&width=600&height=100&lines=Hey+there;I'm+Alexander+%2F+noteaya"
+  />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=36&color=30363D&width=600&height=100&lines=Hey+there;I'm+Alexander+%2F+noteaya"
+    alt="Hey there, I'm Alexander"
+    width="100%"
+  />
+</picture>
+
+<pre>
+Python & Go Developer
+Backend systems · Automation · Infrastructure
+Neural networks · GPU computing · ML experiments
+Building tools, exploring ideas, breaking things
+</pre>
+
+</td>
+
+<td width="38%" valign="middle" align="center">
+
+<img
+  src="./noteaya-avatar.png"
+  width="260"
+  alt="Alexander Bakhtin"
+/>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<a href="https://t.me/aeternaamor">
+  <img src="https://img.shields.io/badge/Telegram-@aeternaamor-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram" />
+</a>
+&nbsp;
+<a href="https://github.com/noteaya">
+  <img src="https://img.shields.io/badge/GitHub-noteaya-24292F?style=flat&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br><br>
+
+<img
+  src="https://skillicons.dev/icons?i=python,go,pytorch,tensorflow,git,linux&theme=dark"
+  alt="Python, Go, PyTorch, TensorFlow, Git and Linux"
+/>
+
+<br><br>
+
+<img
+  src="https://komarev.com/ghpvc/?username=noteaya&style=flat-square&color=808080&label=PROFILE+VISITORS"
+  alt="Profile Visitors"
+/>
+
+<br>
+
+<img src="./kyubey.gif" height="42" alt="Kyubey" />
+
+</div>
+
 ---
-🧠 About me
-```text
-> whoami
-  Alexander Bakhtin
 
-> languages
-  Python · Go
+<h3 align="center">SELECTED PROJECT</h3>
 
-> focused on
-  Backend development · Automation · Systems · Developer tools
+<div align="center">
 
-> mindset
-  Build things. Break things. Learn. Improve. Repeat.
-```
-⚙️ Tech stack
+<a href="https://github.com/noteaya/tg-ws-proxy">
+  <img src="https://img.shields.io/badge/Python-tg--ws--proxy-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="tg-ws-proxy" />
+</a>
+
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,go,git,linux&theme=dark&perline=4" alt="Python, Go, Git and Linux" />
-  </a>
+  A local SOCKS5 proxy for Telegram Desktop over WebSocket.
+  <br>
+  Custom UI · Themes · Windows autostart
 </p>
-🐍 Contribution Snake
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./dist/github-snake.svg" />
-    <img src="./dist/github-snake.svg" alt="GitHub contribution snake animation" width="100%" />
-  </picture>
-</p>
-🧊 3D Contributions
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution calendar" width="100%" />
-</p>
+
+<a href="https://github.com/noteaya/tg-ws-proxy">
+  View repository →
+</a>
+
+</div>
+
 ---
-<p align="center">
-  <sub>Thanks for stopping by. Keep building.</sub>
-</p>
+
+<h3 align="center">🐍 CONTRIBUTION SNAKE</h3>
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./dist/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./dist/github-snake.svg"
+  />
+  <img
+    src="./dist/github-snake.svg"
+    width="100%"
+    alt="Contribution Snake"
+  />
+</picture>
+
+</div>
+
+---
+
+<h3 align="center">🧊 3D CONTRIBUTIONS</h3>
+
+<div align="center">
+
+<img
+  src="./profile-3d-contrib/profile-night-rainbow.svg"
+  width="100%"
+  alt="3D Contributions"
+/>
+
+</div>
